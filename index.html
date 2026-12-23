@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>emodimo12 — Fun Little Arcade Games</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Adsterra Slot #9: Social Bar / Popunder Script -->
+  <div id="ad-slot-9" class="ad-script-slot" data-ad-slot="9"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo-badge">🎮</span>
+        <div>
+          <h1>emodimo12</h1>
+          <p class="tagline">Instant Mini-Games Arcade</p>
+        </div>
+      </div>
+      <div class="header-stats">
+        <span class="stat-pill">🏆 High Scores Saved Locally</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Adsterra Slot #1: Top Leaderboard (728x90) -->
+  <div class="container ad-wrapper">
+    <div id="ad-slot-1" class="ad-box ad-728x90" data-ad-slot="1">
+      <span class="ad-label">Adsterra Slot #1 • Top Leaderboard (728×90)</span>
+    </div>
+  </div>
+
+  <div class="page-layout container">
+    <!-- Adsterra Slot #6: Left Skyscraper (160x600) -->
+    <aside class="side-rail left-rail">
+      <div id="ad-slot-6" class="ad-box ad-160x600" data-ad-slot="6">
+        <span class="ad-label">Adsterra Slot #6<br />Left Skyscraper<br />(160×600)</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <section class="hero-banner">
+        <div class="hero-text">
+          <h2>Pick a Game &amp; Play Instantly</h2>
+          <p>No downloads, no sign-ups. Just pure bite-sized arcade fun.</p>
+        </div>
+        <!-- Adsterra Slot #2: Hero Medium Rectangle (300x250) -->
+        <div id="ad-slot-2" class="ad-box ad-300x250" data-ad-slot="2">
+          <span class="ad-label">Adsterra Slot #2<br />Medium Rectangle (300×250)</span>
+        </div>
+      </section>
+
+      <section class="games-grid" aria-label="Mini Games">
+        <article class="game-card" data-game="snake">
+          <div class="game-icon">🐍</div>
+          <h3>Neon Snake</h3>
+          <p>Eat the glowing orbs, grow longer, and don't hit the walls!</p>
+          <button class="play-btn" onclick="openGame('snake')">Play Now</button>
+        </article>
+
+        <article class="game-card" data-game="memory">
+          <div class="game-icon">🃏</div>
+          <h3>Memory Match</h3>
+          <p>Flip cards and match all emoji pairs in as few moves as possible.</p>
+          <button class="play-btn" onclick="openGame('memory')">Play Now</button>
+        </article>
+
+        <article class="game-card" data-game="whack">
+          <div class="game-icon">⚡</div>
+          <h3>Reflex Rush</h3>
+          <p>Tap the glowing targets before time runs out. Test your speed!</p>
+          <button class="play-btn" onclick="openGame('whack')">Play Now</button>
+        </article>
+
+        <article class="game-card" data-game="tictactoe">
+          <div class="game-icon">❌⭕</div>
+          <h3>Tic-Tac-Toe</h3>
+          <p>Classic 3×3 strategy against a smart AI opponent.</p>
+          <button class="play-btn" onclick="openGame('tictactoe')">Play Now</button>
+        </article>
+      </section>
+
+      <!-- Adsterra Slot #3: Mid-Page Native Banner -->
+      <div class="ad-wrapper">
+        <div id="ad-slot-3" class="ad-box ad-native" data-ad-slot="3">
+          <span class="ad-label">Adsterra Slot #3 • Mid-Page Native Banner</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- Adsterra Slot #7: Right Skyscraper (160x600) -->
+    <aside class="side-rail right-rail">
+      <div id="ad-slot-7" class="ad-box ad-160x600" data-ad-slot="7">
+        <span class="ad-label">Adsterra Slot #7<br />Right Skyscraper<br />(160×600)</span>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Adsterra Slot #8: Footer Leaderboard (728x90) -->
+  <div class="container ad-wrapper">
+    <div id="ad-slot-8" class="ad-box ad-728x90" data-ad-slot="8">
+      <span class="ad-label">Adsterra Slot #8 • Footer Leaderboard (728×90)</span>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 <strong>emodimo12</strong> • Built for quick arcade fun.</p>
+    </div>
+  </footer>
+
+  <!-- Game Modal -->
+  <div id="game-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modal-title">Game</h2>
+        <div class="modal-controls">
+          <span id="game-score" class="score-badge">Score: 0</span>
+          <button class="close-btn" onclick="closeGame()" aria-label="Close game">✕</button>
+        </div>
+      </div>
+
+      <!-- Adsterra Slot #4: Game Modal Top Banner (468x60) -->
+      <div id="ad-slot-4" class="ad-box ad-468x60" data-ad-slot="4">
+        <span class="ad-label">Adsterra Slot #4 • Modal Top Banner (468×60)</span>
+      </div>
+
+      <div id="game-stage" class="game-stage"></div>
+
+      <!-- Adsterra Slot #5: Game Modal Bottom Banner (728x90) -->
+      <div id="ad-slot-5" class="ad-box ad-728x90" data-ad-slot="5">
+        <span class="ad-label">Adsterra Slot #5 • Modal Bottom Banner (728×90)</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="ads-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

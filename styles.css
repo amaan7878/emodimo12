@@ -214,6 +214,16 @@ body {
   min-height: 600px;
 }
 
+.ad-160x300 {
+  width: 160px;
+  min-height: 300px;
+}
+
+.ad-320x50 {
+  width: 320px;
+  min-height: 50px;
+}
+
 .ad-468x60 {
   width: 100%;
   max-width: 468px;
